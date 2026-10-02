@@ -8,7 +8,7 @@ Développeur web — Le Puy‑en‑Velay
 
 Développeur web **TypeScript**. Applications **React** / **Next.js** sur base T3. Architecture claire, code maintenable, interfaces sobres.
 
-* Site : [https://milocartal.github.io/](https://milocartal.github.io/)
+* Site : [https://milocartal.com/](https://milocartal.com/)
 * Localisation : Le Puy‑en‑Velay
 
 ---
